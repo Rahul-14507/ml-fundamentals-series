@@ -60,7 +60,7 @@ jupyter
 **Install**
 
 ```bash
-git clone https://github.com/beradioactive/ml-fundamentals-series
+git clone https://github.com/Rahul-14507/ml-fundamentals-series.git
 cd ml-fundamentals-series
 pip install numpy pandas matplotlib jupyter
 jupyter notebook
@@ -71,6 +71,7 @@ jupyter notebook
 ## 🗺️ Full Roadmap
 
 This repo is part of a complete ML → LLM learning path:
+
 - 📂 Playlist 01 — ML Fundamentals ← **You are here**
 - 📂 Playlist 02 — Deep Learning
 - 📂 Playlist 03 — CNNs
