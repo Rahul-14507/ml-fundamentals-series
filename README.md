@@ -27,30 +27,35 @@ _Table updates every week with new videos._
 
 ## 📂 Repo Structure
 
+```
 ml-fundamentals-series/
 │
 ├── video-01-what-is-ml/
-│ ├── notes.pdf
+│   ├── notes.pdf
 │
 ├── video-02-loss-gradients-linear-regression/
-│ ├── notes.pdf
+│   ├── notes.pdf
 │
 ├── video-03-multiple-features-matrix-math-first-ml-code/
-│ ├── notebook.ipynb
-│ └── cooldrink_sales.csv
+│   ├── notebook.ipynb
+│   └── cooldrink_sales.csv
 │
 └── ...
+```
 
 ---
 
 ## 🛠️ Setup
 
 **Requirements**
+
+```
 python >= 3.8
 numpy
 pandas
 matplotlib
 jupyter
+```
 
 **Install**
 
@@ -66,16 +71,16 @@ jupyter notebook
 ## 🗺️ Full Roadmap
 
 This repo is part of a complete ML → LLM learning path:
-📂 Playlist 01 — ML Fundamentals ← You are here
-📂 Playlist 02 — Deep Learning
-📂 Playlist 03 — CNNs
-📂 Playlist 04 — Computer Vision
-📂 Playlist 05 — RNNs & LSTMs
-📂 Playlist 06 — Transformers & Attention
-📂 Playlist 07 — Generative AI
-📂 Playlist 08 — LLMs
-📂 Playlist 09 — Fine-Tuning
-📂 Playlist 10 — RAG
+- 📂 Playlist 01 — ML Fundamentals ← **You are here**
+- 📂 Playlist 02 — Deep Learning
+- 📂 Playlist 03 — CNNs
+- 📂 Playlist 04 — Computer Vision
+- 📂 Playlist 05 — RNNs & LSTMs
+- 📂 Playlist 06 — Transformers & Attention
+- 📂 Playlist 07 — Generative AI
+- 📂 Playlist 08 — LLMs
+- 📂 Playlist 09 — Fine-Tuning
+- 📂 Playlist 10 — RAG
 
 Each playlist gets its own repo as the series progresses.
 
